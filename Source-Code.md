@@ -3,6 +3,10 @@
 ## Goals
 Goals功能的需要使用到**useGoal**、**useGoals**、**getGlobalGoalsList**。
 
+```ts
+var goals = useGoals("daily", [useGoal({title: "title"})])
+globalGoals.push(goals.get())
+```
 通过useGoal()创建一个g元素，然后通过useGoals()创建一个gs对象，使用gs.push(g)向gs对象添加g元素。当gs对象的元素添加完毕，需要向全局gl对象添加gs对象，通过getGlobalGoals().push(gs)，当gs添加到gl后gl的数据会被保存到localStorage。
 
 ```
